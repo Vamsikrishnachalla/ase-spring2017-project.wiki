@@ -121,9 +121,9 @@ On selecting the option, A chat Screen opens up.
 
 ![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183953.jpg)
  
-4.4. Unit Testing:
+#4.4. Unit Testing:
 The below are the unit cases for second phase of the project:
-# s.no	Test case title	Description	Expected outcome	                                            Result
+# s.no	Test case title		            Expected outcome	                                            Result
 
 1	User login verification 	The user should provide valid email id and password to login.	
                                         Upon successful login, user needs to be moved to home page	     Pass
