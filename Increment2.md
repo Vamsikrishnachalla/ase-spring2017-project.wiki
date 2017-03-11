@@ -123,22 +123,34 @@ On selecting the option, A chat Screen opens up.
  
 4.4. Unit Testing:
 The below are the unit cases for second phase of the project:
-s.no	Test case title	Description	Expected outcome	Result
-1	User login verification	The user should provide valid email id and password to login.	Upon successful login, user needs to be moved to home page	Pass
-2	User login validation with invalid credentials	User will enter wrong credentials	As the user have entered wrong credentials, access should be declined.	Pass
-3	User login verification without details	User will not enter any credentials.	User should not be granted access as he had not entered any credentials.	Pass
-4.	Correct navigation to choosen page	User will give login credentials	Upon successful login, the page should navigate to course selection page	Pass
-5	Navigation after choosing the course	User will select the course he is enrolled in	Upon choosing the course, user needs to be navigated to talk with tutor, ta and discussion forum page	Pass
-6	Navigation to Chat Screen page	User will select the option to either talk with tutor or TA or to engage in discussion forum.	Upon Choosing the Option, User needs to be navigated to Chat Screen page.	Pass
+# s.no	Test case title	Description	Expected outcome	                                            Result
 
-4.5. Deployment: 
+1	User login verification 	The user should provide valid email id and password to login.	
+                                        Upon successful login, user needs to be moved to home page	     Pass
+
+2	User login validation with 	User will enter wrong credentials. As the user	
+         invalid credentials             have entered wrong credentials, access should be declined.	     Pass
+
+3	User login verification 	User will not enter any credentials.User should not be granted 
+         without details                access as he had not entered any credentials.                        Pass
+
+4.	Correct navigation to choosen 	User will give login credentials.Upon successful login, the 
+         page                             page should navigate to course selection page	                     Pass
+
+5	Navigation after choosing the 	User will select the course he is enrolled in.Upon choosing the 
+        course                          course, user needs to be navigated to talk with tutor, ta and        Pass
+                                        discussion forum page	                                            
+
+6	Navigation to Chat Screen page	User will select the option to either talk with tutor or TA or 
+                                        to engage in discussion forum.	Upon Choosing the Option, User       Pass
+                                        needs to be navigated to Chat Screen page.	                      
+
+#4.5. Deployment: 
 •	We have deployed our application on an emulator as well as on Device and have taken screenshots.
 •	We have explained about implementation in detailed in the above sections.
 •	GitHub link for source code and documentation :
 
-
-
-4.6. Project Management:
+#4.6. Project Management:
 Technologies used:  Android SDK, JAVA SDK.
 Software used: Android studio.
 In this increment we have completed the following work:
@@ -151,8 +163,8 @@ In this increment we have completed the following work:
 7.	Added navigation.
 8.	Courses and Options page.
 9.	Implemented Chat Screen.
-Contributions:
+#Contributions:
 Vamsi Krishna Challa: 33.33%
 Shankar Pentyala: 33.3%
 Girish Kumar Reddy Nagella: 33.3%
- 
+ ![Metachart](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/meta-chart.jpeg)
