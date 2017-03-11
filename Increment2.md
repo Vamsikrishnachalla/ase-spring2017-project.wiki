@@ -119,7 +119,7 @@ On selecting the option, A chat Screen opens up.
 
 ![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183923.jpg)
 
-![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183953.jpg
+![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183953.jpg)
  
 4.4. Unit Testing:
 The below are the unit cases for second phase of the project:
