@@ -1,4 +1,4 @@
-# **project increment 2**
+# **Project increment 2**
 
 # **Project Title: Course Buddy**
 
@@ -34,33 +34,45 @@ This application in creating a healthy environment where learning evolves from d
 
 # 3.	Project Plan:
 # 3.1.	Schedule for different Increments:
-![Schedule](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot%20(56).png)
+
+![cd](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot%20(56).png)
 
 #3.2.	Project timelines, Members and responsibilities:
 	Below are the issues that were created under each increment.
 	These tasks are assigned to team members.
 	Once the respective task is accomplished, the issue is moved to closed state.
- ![Timeline](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot%20(57).png)
+
+![cc](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot%20(57).png)
+ 
 
 #3.3.	Burndown chart:
-![Burndown](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Burndown.png)
+
+![w](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Burndown.png)
 
 #3.4 Velocity Tracking:
-![VelocityTracking](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Velocity%20Tracking.png)
+
+![e](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Velocity%20Tracking.png)
+
 
 #4. Second Increment Report:
 In this increment we have designed UI mockups by designing wireframes and by keeping them in mind, we have designed login pages, course selection page and choosing the option to talk with anyone of the professors or teaching assistants or course buddies.
+
 #  4.1. Existing services / REST API:
       In this current increment, we have used Firebase services. In the future increments, we may stick with firebase or use other services.
+
 # 4.2. Detail design of features:
+
   #    4.2.1 Wireframes:
+
 The wireframes for second phase of project are shown below:
 Login page: after user opens the application, one would be asked to enter the credentials to enter into the application.
 
  ![Wireframe](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Wireframes/sad.png)
 
 The user should have already be registered i.e., the details of the user must be already available with us as it is related to university and the details of student would be uploaded on a pre hand for authentication.
+
 This wireframe comes once the login is successful.
+
 In this wireframe we will be able to see the options to choose the courses In which we have enrolled.
 
  ![Wireframe](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Wireframes/sad(1).png)
@@ -83,43 +95,64 @@ Upon Selecting an option, you will be redirected to chat screen,
  
 Class diagram:
 
- ![Class](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/UML%20Diagrams/CourseBuddy.png)
+ ![r](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/umldiagrams/CourseBuddy.png)
 
 Software architecture diagram:
  
-![s/w](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/sad(3).png)
+![t](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/sad(3).png)
 
 Sequence diagram:
  
-![Sequence](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/UML%20Diagrams/sequence%20diagram.png)
+![y](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/umldiagrams/sequence%20diagram.png)
+
 
 4.3. Implementation:
 
 Home page for application:
  
-![Screenshot](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2.JPG)
+![1](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2.JPG)
+
+we need to enter the ser name first, or else it would prevent from logging in:
+
+![2](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_1.JPG)
+
+if we try logging in, without entering password, it prevents us from signing in and requests us to enter password:
+
+![3](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_2.JPG)
+
+if we enter an invalid password, it would prompt to us:
+
+![4](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_3.JPG)
 
 On successful login, we would get the option to choose the course: 
  
-![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_4.JPG)
+![5](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_4.JPG)
 
-![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_5.JPG)
+
+![6](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_5.JPG)
+
 
 On selecting the course, we would get an option to talk with anyone:  
  
-![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_6.JPG)
+![7](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_6.JPG)
 
-![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_7.JPG)
+![8](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Increment2_7.JPG)
 
 On selecting the option, A chat Screen opens up.
+
   
-![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183804.jpg)
+![c1](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot_20170310-183804.jpg)
 
-![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183914.jpg)
+![c2](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot_20170310-183855.jpg)
 
-![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183923.jpg)
+![c3](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot_20170310-183914.jpg)
 
-![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183953.jpg)
+![c4](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot_20170310-183923.jpg)
+
+![c5](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot_20170310-183949.jpg)
+
+![c6](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/Screenshot_20170310-183953.jpg)
+
  
 #4.4. Unit Testing:
 The below are the unit cases for second phase of the project:
@@ -150,6 +183,9 @@ The below are the unit cases for second phase of the project:
 •	We have explained about implementation in detailed in the above sections.
 •	GitHub link for source code and documentation :
 
+https://github.com/Vamsikrishnachalla/ase-spring2017-project/tree/master/project-increment-2
+
+
 #4.6. Project Management:
 Technologies used:  Android SDK, JAVA SDK.
 Software used: Android studio.
@@ -163,8 +199,12 @@ In this increment we have completed the following work:
 7.	Added navigation.
 8.	Courses and Options page.
 9.	Implemented Chat Screen.
+
 #Contributions:
+
 Vamsi Krishna Challa: 33.33%
+
 Shankar Pentyala: 33.3%
+
 Girish Kumar Reddy Nagella: 33.3%
- ![Metachart](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/meta-chart.jpeg)
+![meta](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/documentation/projectscreenshots/meta-chart.jpeg)
