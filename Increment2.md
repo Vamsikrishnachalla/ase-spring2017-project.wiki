@@ -50,17 +50,21 @@ This application in creating a healthy environment where learning evolves from d
 
 #4. Second Increment Report:
 In this increment we have designed UI mockups by designing wireframes and by keeping them in mind, we have designed login pages, course selection page and choosing the option to talk with anyone of the professors or teaching assistants or course buddies.
-  4.1. Existing services / REST API:
+#  4.1. Existing services / REST API:
       In this current increment, we have used Firebase services. In the future increments, we may stick with firebase or use other services.
-4.2. Detail design of features:
-      4.2.1 Wireframes:
+# 4.2. Detail design of features:
+  #    4.2.1 Wireframes:
 The wireframes for second phase of project are shown below:
 Login page: after user opens the application, one would be asked to enter the credentials to enter into the application.
- 
+
+ ![Wireframe](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Wireframes/sad.png)
+
 The user should have already be registered i.e., the details of the user must be already available with us as it is related to university and the details of student would be uploaded on a pre hand for authentication.
 This wireframe comes once the login is successful.
 In this wireframe we will be able to see the options to choose the courses In which we have enrolled.
- 
+
+ ![Wireframe](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Wireframes/sad(1).png)
+
 Upon selecting the subject, we would get the option to talk with one of the required persons which we are needed to talk to like:
 1.	Professor
 2.	Teaching assistants
@@ -68,63 +72,54 @@ Upon selecting the subject, we would get the option to talk with one of the requ
 
 This is the wireframe for choosing the option to talk or else log off from the application.
 
- 
+ ![Wireframe](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Wireframes/sad(2).png)
+
 
 Upon Selecting an option, you will be redirected to chat screen,
+
+![Wireframe](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Wireframes/Chat.png)
  
 4.2.2 User Stories:
  
 Class diagram:
 
- 
+ ![Class](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/UML%20Diagrams/CourseBuddy.png)
 
-
-									
-	
-
- 	
 Software architecture diagram:
  
-
-
-
-
-
-
-
-
+![s/w](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/sad(3).png)
 
 Sequence diagram:
  
-
-
-
-
+![Sequence](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/UML%20Diagrams/sequence%20diagram.png)
 
 4.3. Implementation:
 
 Home page for application:
  
-
-
+![Screenshot](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2.JPG)
 
 On successful login, we would get the option to choose the course: 
  
- 
+![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_4.JPG)
 
-
-
+![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_5.JPG)
 
 On selecting the course, we would get an option to talk with anyone:  
  
+![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_6.JPG)
 
-
-
-
-
+![S](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Increment2_7.JPG)
 
 On selecting the option, A chat Screen opens up.
   
+![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183804.jpg)
+
+![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183914.jpg)
+
+![chat](https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183923.jpg)
+
+https://github.com/Vamsikrishnachalla/ase-spring2017-project/blob/master/project-increment-2/Documentation/Screenshots/Screenshot_20170310-183953.jpg
  
 4.4. Unit Testing:
 The below are the unit cases for second phase of the project:
